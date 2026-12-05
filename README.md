@@ -94,7 +94,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ### B. KCL – Current measurements
 
 | S. No. | I 30 Ω | I 50 Ω | I 100 Ω |V |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
 | Theoritical |-1.48A |1.85A |0.56A |52.63V |
 | Practical |1.58A |1.05A |0.53A |52.6V | 
 
