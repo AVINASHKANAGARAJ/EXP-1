@@ -10,7 +10,7 @@
 
 a. To verify Kirchhoff's Voltage Law (KVL) for the given circuit.
 
-b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
+b. To verify Kirchhoff's Current Law (KCL) for the given circuit. 
 
 ## APPARATUS REQUIRED
 
